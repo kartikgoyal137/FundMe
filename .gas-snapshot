@@ -1,0 +1,8 @@
+FundMeTest:testAddFunder() (gas: 102856)
+FundMeTest:testFundFail() (gas: 25071)
+FundMeTest:testFundUpdate() (gas: 102629)
+FundMeTest:testMinUSD() (gas: 5815)
+FundMeTest:testOwner() (gas: 5885)
+FundMeTest:testOwnerCanWithdraw() (gas: 101709)
+FundMeTest:testVersion() (gas: 11220)
+FundMeTest:testWithdraw() (gas: 90808)
